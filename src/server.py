@@ -1,7 +1,7 @@
 # src/server.py
 import sys
 import atexit
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 from src.db.client import DatabricksClient
 from src.tools.metadata import register_metadata_tools
 from src.tools.warehouse import register_warehouse_tools

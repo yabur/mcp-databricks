@@ -13,9 +13,10 @@ COPY main.py .
 
 RUN pip install --no-cache-dir -e .
 
+ENV MCP_TRANSPORT=sse
+ENV MCP_HOST=0.0.0.0
+ENV MCP_PORT=8767
 
-# Expose any necessary ports (if running over SSE/HTTP instead of Stdio)
-# EXPOSE 8000
 EXPOSE 8767
 
-CMD ["python", "-m", "main"]
+CMD ["python", "main.py"]

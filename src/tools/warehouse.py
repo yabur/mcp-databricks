@@ -1,4 +1,4 @@
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 
 from src.db.client import DatabricksClient
 from src.db.operations import DatabricksOperations
